@@ -6,6 +6,7 @@
 
 - Reposition the profile around AI agents, software development and design engineering.
 - Introduce a concise, monochromatic technology badge system.
+- Replace external badge URLs with 20 repository-hosted SVG assets.
 - Separate current interests from historical foundations.
 - Add a technical journey and profile changelog.
 - Retain the existing legacy archive and Git history.

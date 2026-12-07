@@ -30,19 +30,19 @@ Tools and technologies I have worked with or explored, not a claim of equal prof
 
 **AI & agents**
 
-![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Claude Code](https://img.shields.io/badge/Claude_Code-30363D?style=flat-square&labelColor=30363D&color=30363D) ![OpenAI](https://img.shields.io/badge/OpenAI-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Ollama](https://img.shields.io/badge/Ollama-30363D?style=flat-square&labelColor=30363D&color=30363D) ![MCP](https://img.shields.io/badge/MCP-30363D?style=flat-square&labelColor=30363D&color=30363D)
+![Hermes Agent](./assets/badges/hermes-agent.svg) ![Claude Code](./assets/badges/claude-code.svg) ![OpenAI](./assets/badges/openai.svg) ![Ollama](./assets/badges/ollama.svg) ![MCP](./assets/badges/mcp.svg)
 
 **Development**
 
-![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&labelColor=30363D&color=30363D) ![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Vue.js](https://img.shields.io/badge/Vue.js-30363D?style=flat-square&labelColor=30363D&color=30363D) ![PHP](https://img.shields.io/badge/PHP-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Flask](https://img.shields.io/badge/Flask-30363D?style=flat-square&labelColor=30363D&color=30363D) ![SQL](https://img.shields.io/badge/SQL-30363D?style=flat-square&labelColor=30363D&color=30363D)
+![Python](./assets/badges/python.svg) ![JavaScript](./assets/badges/javascript.svg) ![Vue.js](./assets/badges/vue-js.svg) ![PHP](./assets/badges/php.svg) ![Flask](./assets/badges/flask.svg) ![SQL](./assets/badges/sql.svg)
 
 **Infrastructure**
 
-![Docker](https://img.shields.io/badge/Docker-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Linux](https://img.shields.io/badge/Linux-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Git](https://img.shields.io/badge/Git-30363D?style=flat-square&labelColor=30363D&color=30363D) ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Cloudflare](https://img.shields.io/badge/Cloudflare-30363D?style=flat-square&labelColor=30363D&color=30363D)
+![Docker](./assets/badges/docker.svg) ![Linux](./assets/badges/linux.svg) ![Git](./assets/badges/git.svg) ![GitHub](./assets/badges/github.svg) ![Cloudflare](./assets/badges/cloudflare.svg)
 
 **Design & testing**
 
-![Figma](https://img.shields.io/badge/Figma-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Canva](https://img.shields.io/badge/Canva-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Playwright](https://img.shields.io/badge/Playwright-30363D?style=flat-square&labelColor=30363D&color=30363D)
+![Figma](./assets/badges/figma.svg) ![Canva](./assets/badges/canva.svg) ![Tailwind CSS](./assets/badges/tailwind-css.svg) ![Playwright](./assets/badges/playwright.svg)
 
 ## 04 / Currently learning
 
