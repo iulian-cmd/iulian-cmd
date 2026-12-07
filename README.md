@@ -1,92 +1,75 @@
-<div align="center">
+# Iulian.
 
-# Hi, I'm Iulian 👋
+**AI Agents / Software Development / Design Engineering**
 
-### Building practical AI-agent workflows, automation experiments, and learning systems
+Exploring the intersection of artificial intelligence, software development and digital design through practical projects.
 
-I learn by building, testing, and documenting what actually works.
+`BUILD · EXPERIMENT · VERIFY · DOCUMENT`
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-111827?style=flat-square)
-![Automation](https://img.shields.io/badge/Automation-0F766E?style=flat-square)
-![Linux & VPS](https://img.shields.io/badge/Linux_%26_VPS-334155?style=flat-square&logo=linux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white)
-![Human-friendly UX](https://img.shields.io/badge/Human--friendly_UX-7C3AED?style=flat-square)
+---
 
-</div>
+## 01 / Current focus
 
-## 2026 focus
+- **Agentic AI:** tools, skills, MCP, memory, orchestration and reliable workflows.
+- **Automation:** API integrations, scheduled tasks and self-hosted experiments.
+- **Design engineering:** AI-assisted web development, UI/UX, design systems and browser testing.
 
-I am exploring how AI agents become useful, reliable tools—not only impressive demos.
+## 02 / Project laboratory
 
-- **Hermes Agent:** tools, skills, plugins, APIs, MCP, context, memory, scheduling, and verification
-- **Reliable workflows:** delegation, workflow state, checkpoints, recovery, and clear handoffs
-- **Self-hosted experimentation:** Linux VPS operations, SSH, Telegram interaction, and scheduled automation
-- **Learning systems:** transforming verified experiments into structured lessons and reusable documentation
-- **Design:** making technical learning clear, visual, and enjoyable to follow
+| Project | Focus |
+| :--- | :--- |
+| **Hermes Learning Studio** · Private | Agent workflows, infrastructure and reusable technical documentation. |
+| **AI-assisted web design studio** · Private | Claude Code, design exploration, prototyping and testing. |
+| **Gmail API experiments** | OAuth 2.0 and API integration. |
+| [Flask Task App](https://github.com/iulian-cmd/flask_python_taskmaster) | Python, Flask, SQLite and CRUD application development. |
+| [Canvas Experiments](https://github.com/iulian-cmd/canvas_test_002) | Creative coding with JavaScript and HTML5 Canvas. |
 
-> Current learning thread: delegate-driven workflows, state, checkpoints, and recovery.
+## 03 / Technology stack
 
-## Featured work
+Tools and technologies I have worked with or explored, not a claim of equal proficiency.
 
-| Project | What it represents |
-|---|---|
-| **Hermes Learning Studio** · Private | A course and learning hub built from verified Hermes Agent experiments, with structured lessons, milestones, and practical resources. |
-| [Flask Task App](https://github.com/iulian-cmd/flask_python_taskmaster) | A Python CRUD project using Flask, SQLite, SQLAlchemy, Jinja templates, and create/update/delete routes. |
-| [Arduino Weather Station](https://github.com/iulian-cmd/weather_arduino_processing) | Weather data from Arduino components displayed through a web server or a Processing interface. |
-| [Canvas Experiments](https://github.com/iulian-cmd/canvas_test_002) | Small HTML5 Canvas, JavaScript, HTML, and CSS experiments. |
+**AI & agents**
 
-## How I work
+![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Claude Code](https://img.shields.io/badge/Claude_Code-30363D?style=flat-square&labelColor=30363D&color=30363D) ![OpenAI](https://img.shields.io/badge/OpenAI-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Ollama](https://img.shields.io/badge/Ollama-30363D?style=flat-square&labelColor=30363D&color=30363D) ![MCP](https://img.shields.io/badge/MCP-30363D?style=flat-square&labelColor=30363D&color=30363D)
 
-- Build small, practical experiments
-- Separate observed results from assumptions
-- Document failures as carefully as successes
-- Prefer understandable systems over unnecessary complexity
-- Turn acquired knowledge into something reusable
+**Development**
 
-## Areas I have worked with and studied
+![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&labelColor=30363D&color=30363D) ![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Vue.js](https://img.shields.io/badge/Vue.js-30363D?style=flat-square&labelColor=30363D&color=30363D) ![PHP](https://img.shields.io/badge/PHP-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Flask](https://img.shields.io/badge/Flask-30363D?style=flat-square&labelColor=30363D&color=30363D) ![SQL](https://img.shields.io/badge/SQL-30363D?style=flat-square&labelColor=30363D&color=30363D)
 
-**Current direction**
+**Infrastructure**
 
-`AI agents` · `Hermes Agent` · `Automation` · `Linux` · `VPS` · `SSH` · `APIs` · `MCP` · `Git` · `GitHub` · `Docker`
+![Docker](https://img.shields.io/badge/Docker-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Linux](https://img.shields.io/badge/Linux-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Git](https://img.shields.io/badge/Git-30363D?style=flat-square&labelColor=30363D&color=30363D) ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Cloudflare](https://img.shields.io/badge/Cloudflare-30363D?style=flat-square&labelColor=30363D&color=30363D)
 
-**Software and web**
+**Design & testing**
 
-`Python` · `JavaScript` · `HTML` · `CSS` · `Vue.js` · `PHP` · `Laravel` · `Flask` · `REST APIs` · `MySQL`
+![Figma](https://img.shields.io/badge/Figma-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Canva](https://img.shields.io/badge/Canva-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-30363D?style=flat-square&labelColor=30363D&color=30363D) ![Playwright](https://img.shields.io/badge/Playwright-30363D?style=flat-square&labelColor=30363D&color=30363D)
 
-**Design and visual tools**
+## 04 / Currently learning
 
-`UI/UX` · `Figma` · `Canva` · `Photoshop` · `Tailwind CSS` · `Bootstrap`
+Agent orchestration · Design systems · Swift · AI-assisted video editing
 
-## Technical foundation
+## 05 / How I work
+
+Build small, practical experiments. Separate observed results from assumptions. Document failures as carefully as successes. Prefer understandable systems over unnecessary complexity.
 
 <details>
-<summary><strong>Open the complete earlier toolbox and learning areas</strong></summary>
+<summary><strong>Technical foundations</strong></summary>
 
-<br>
-
-These technologies remain part of my learning history and technical foundation, even when they are not part of my current daily practice.
-
-- **Project management:** Agile, Scrum
-- **Frontend:** HTML, CSS, Tailwind CSS, Bootstrap, Vue.js, JavaScript
-- **Backend:** PHP, Laravel, Python, Flask, REST APIs
-- **Databases and ORM:** MySQL, SQL Workbench, Eloquent ORM, SQLite, SQLAlchemy
-- **DevOps and tooling:** Docker, Git, GitHub, GitLab, SSH, Composer, NPM, AWS
-- **Design and UI/UX:** Figma, Canva, Photoshop
-- **CMS:** WordPress, Joomla
-- **IoT and embedded:** C, Arduino, Processing
-- **Operating systems:** Linux, Windows
-- **Development environment:** Visual Studio Code
-
-The [previous profile README](./PROFILE_LEGACY.md) is preserved in full.
+- Web: HTML, CSS, Bootstrap, Vue.js, JavaScript, PHP, Laravel, WordPress, Joomla
+- Data and APIs: MySQL, SQLite, SQLAlchemy, Eloquent ORM, REST APIs, OAuth 2.0
+- Infrastructure: Linux, Windows, SSH, TCP/IP, VPS, Docker, GitLab, Composer, npm, AWS fundamentals
+- Design: Photoshop, Figma, Canva
+- Embedded: C, Arduino, Processing — [Weather Station](https://github.com/iulian-cmd/weather_arduino_processing)
+- Methods: Agile, Scrum
 
 </details>
 
-## Learning philosophy
+---
 
-Technology changes quickly, and knowledge becomes less fluent when it is not practiced. I keep the foundation, return to it when needed, and continue building from verified experience.
+## Always evolving.
 
-<div align="center">
+This profile represents where I am today, not the limits of what I intend to learn.
 
-**Learning in public. Building with care. Documenting what works.**
+[Technical journey](./JOURNEY.md) · [Profile changelog](./CHANGELOG.md) · [Legacy profile](./PROFILE_LEGACY.md)
 
-</div>
+**Learning continuously. Building deliberately.**
